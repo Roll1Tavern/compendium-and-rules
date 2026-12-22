@@ -3,6 +3,7 @@ pub mod backgrounds;
 pub mod characters;
 pub mod classes;
 pub mod equipment;
+pub mod error;
 pub mod feats;
 pub mod health;
 pub mod species;

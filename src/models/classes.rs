@@ -1,0 +1,1 @@
+//! Classes catalog table.

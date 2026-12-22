@@ -1,0 +1,1 @@
+//! Backgrounds catalog table.

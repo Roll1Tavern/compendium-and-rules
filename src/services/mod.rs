@@ -4,5 +4,6 @@ pub mod characters;
 pub mod classes;
 pub mod equipment;
 pub mod feats;
+pub mod health;
 pub mod species;
 pub mod spells;

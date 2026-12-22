@@ -1,0 +1,1 @@
+//! Feats catalog table.

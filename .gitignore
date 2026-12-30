@@ -1,2 +1,4 @@
-/target
+/bin
+/compendium-and-rules
+/.idea
 .env
